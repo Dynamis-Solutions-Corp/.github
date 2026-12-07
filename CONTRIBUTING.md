@@ -9,7 +9,8 @@ Applies to every repository of the organisation.
 | `site-` | Dynamis websites | `site-web` |
 | `tpl-` | Templates, marked as template repositories | `tpl-powerbi-project` |
 | `lib-` | Reusable internal assets | `lib-powerbi-themes`, `lib-kpi-catalogue` |
-| `pbi-` | Power BI projects | `pbi-<client>-<scope>` |
+| `pbi-` | Power BI client projects | `pbi-<client>-<scope>` |
+| `pbi-demo-` | Internal Power BI demos on demo data (presentations, starting points) | `pbi-demo-supply-chain` |
 | `fabric-` | Fabric notebooks, pipelines, lakehouses | `fabric-<client>-<scope>` |
 | `ops-` | Automation and internal tooling | `ops-deploy` |
 | `media-` | Video and design projects | `media-showreel` |

@@ -1,0 +1,23 @@
+name: Bug
+description: Something does not work as expected
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens
+      description: What you did, what you expected, what you got.
+    validations:
+      required: true
+  - type: textarea
+    id: where
+    attributes:
+      label: Where
+      description: Page, report, environment, browser or version.
+  - type: checkboxes
+    id: data
+    attributes:
+      label: Data
+      options:
+        - label: This issue contains no client data or credentials
+          required: true

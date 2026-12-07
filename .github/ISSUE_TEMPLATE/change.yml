@@ -1,0 +1,23 @@
+name: Change request
+description: A new feature, KPI, page or improvement
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: Need
+      description: Who needs it and what decision it supports.
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+      description: How we will know it works.
+  - type: checkboxes
+    id: data
+    attributes:
+      label: Data
+      options:
+        - label: This request contains no client data or credentials
+          required: true

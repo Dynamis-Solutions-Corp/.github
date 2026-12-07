@@ -2,7 +2,7 @@
 
 Independent Microsoft Data & AI consultancy for supply chain, operations and finance leaders.
 
-**Power BI** · **Microsoft Fabric** · **AI Agents & Apps** · **Audit & Training**
+**Power BI** - **Microsoft Fabric** - **AI Agents & Apps** - **Audit & Training**
 
 We build the data model, the reports, the apps and the AI agents that show where service, stock and forecast stand, why they moved and what to do next, on the Microsoft tools our clients already own.
 
